@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+data/resume.txt
+data/jobs/
+data/extracted/
+db/

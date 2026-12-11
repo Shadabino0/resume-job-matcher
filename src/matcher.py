@@ -41,7 +41,10 @@ SKILL_ALIASES = {
     "llamaindex": ["llamaindex", "llama index"],
     "fine-tuning": ["fine-tuning", "fine tuning", "finetuning", "lora", "peft"],
     "mlops": ["mlops"],
-    "statsmodels": ["statsmodels"],
+    "statsmodels": ["statsmodels"],    "vllm": ["vllm"],
+    "ollama": ["ollama"],
+    "lstm": ["lstm"],
+    "sarimax": ["sarimax"],
 }
 
 

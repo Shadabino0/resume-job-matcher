@@ -51,19 +51,18 @@ def llm_skills(chunk: str, retries: int = 2) -> list[str]:
 
 
 def clean(items: list[str], text: str, text_skills: set[str]) -> set[str]:
-    """خروجی خام مدل را به اسم‌های استاندارد تبدیل و مهارت‌های ساختگی را حذف می‌کند."""
     norm_text = normalize(text)
     out = set()
     for item in items:
-        # ۱) مهارت شناخته‌شده: فقط اگر واقعاً در متن آگهی هست (جلوی hallucination)
-        out |= extract_skills(item) & text_skills
-        # ۲) مهارت ناشناخته: کوتاه باشد، جمله نباشد و عیناً در متن آگهی بیاید
+        known = extract_skills(item) & text_skills
+        if known:                 # مهارت شناخته‌شده: فقط اسم استاندارد
+            out |= known
+            continue
         name = normalize(item).strip()
         in_text = re.search(rf"(?<!\w){re.escape(name)}(?!\w)", norm_text)
         if (name not in GENERIC and len(name.split()) <= 3 and in_text
                 and not any(b in name for b in BAD_WORDS)):
             out.add(name)
-
     return out
 
 

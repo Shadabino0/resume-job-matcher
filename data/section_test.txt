@@ -1,0 +1,10 @@
+What We’re Looking For
+2+ years of experience building software or ML systems, including at least one LLM-based application shipped to real users.
+Strong Python skills and experience building APIs and backend services with FastAPI or a similar framework.
+Hands-on experience with LLM APIs and open-source models, including prompting, structured outputs, function and tool calling, and RAG.
+Experience with an agent or orchestration framework such as LangChain, LangGraph, or LlamaIndex, and the judgment to know when a simpler approach is better.
+A working understanding of fine-tuning, such as LoRA or PEFT, and when to fine-tune, prompt, or retrieve.
+Solid SQL and data skills, and comfort working with data warehouses and pipelines.
+Experience with Docker, Git, and Linux, and deploying and running services in production.
+A strong sense of ownership, clear communication skills, and the ability to work with non-technical teams.
+Fluent Persian and good written English.

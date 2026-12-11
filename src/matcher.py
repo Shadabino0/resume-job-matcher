@@ -30,14 +30,18 @@ SKILL_ALIASES = {
     "machine learning": ["machine learning", "یادگیری ماشین"],
     "deep learning": ["deep learning", "یادگیری عمیق"],
     "nlp": ["nlp", "natural language processing", "پردازش زبان طبیعی"],
-    "llm": ["llm", "large language model", "مدل زبانی بزرگ",
+    "llm": ["llm", "llms", "large language model", "مدل زبانی بزرگ",
             "مدل های زبانی بزرگ", "مدل زبان بزرگ", "مدل های زبان بزرگ"],
     "rag": ["rag", "retrieval augmented generation", "retrieval-augmented generation"],
     "langchain": ["langchain"],
     "transformers": ["transformers", "transformer", "ترنسفورمر"],
     "hugging face": ["hugging face", "huggingface", "هاگینگ فیس"],
     "prompt engineering": ["prompt engineering", "مهندسی پرامپت", "پرامپت نویسی"],
-    "aws": ["aws"],
+    "aws": ["aws"], "langgraph": ["langgraph"],
+    "llamaindex": ["llamaindex", "llama index"],
+    "fine-tuning": ["fine-tuning", "fine tuning", "finetuning", "lora", "peft"],
+    "mlops": ["mlops"],
+    "statsmodels": ["statsmodels"],
 }
 
 

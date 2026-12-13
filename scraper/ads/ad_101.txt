@@ -1,0 +1,254 @@
+https://jobvision.ir/jobs/1476868/%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-senior-golang-developer
+
+فرصت‌های شغلی
+محصولات
+رده‌بندی شرکت‌ها
+رزومه ساز
+ورود | ثبت نام
+بخش کارفرمایان / ثبت آگهی
+به کمک نیاز دارید؟
+Senior Golang Developer
+(Today)
+System Group
+Tehran/Vanak
+Full Time
+Working days and hours
+Saturday to Wednesday from 8am to 5pm
+Business trips
+-
+Facilities and Benefits
+Loan -
+Bonus -
+Military Service Option -
+Health insurance -
+Flexible working hours -
+Game room -
+Breakfast
+
+این فرصت شغلی چقدر برای من مناسب است؟
+
+تناسب با موقعیت شغلیمقایسه با سایر متقاضیان
+درباره شرکت
+مراحل استخدام
+تصاویر سازمان
+Company Size
+1001 - 5000 employees
+Industry
+IT / Software / Hardware
+Company Type
+Iranian company dealing only with Iranian entities
+Establishment year
+1366
+Ownership type
+Privately held
+توضیحات بیشتر 
+key Requirements
+7 years experience in similar position
+PostgreSQL - Advanced
+Python - Advanced
+Go - Advanced
+Linux - Basic
+Docker - Intermediate
+Kubernetes - Basic
+Job Description
+
+Senior Golang Backend Engineer
+At System Group, we build powerful cloud-native software used by large-scale organizations to manage and grow their businesses. Our engineering team, with 200+ developers, is one of the largest in the country, and we’re still growing.
+We’re looking for a Golang Backend Engineer to help us design, build, and operate reliable backend systems that power our core product.
+
+Requirements:
+- 7+ years experience in backend development (with strong production experience in Go)
+- Strong experience with PostgreSQL (data modeling, query optimization)
+- Experience building/operating scalable systems in production
+- Strong communication skills and a high sense of ownership
+
+What you’ll do:
+- Build and maintain scalable backend services in Go (clean architecture, readable and maintainable code)
+- Work hands-on with PostgreSQL and relational data modeling; write and optimize SQL queries when needed
+- Contribute to system design and architecture (service boundaries, APIs, data consistency, scalability trade-offs)
+- Troubleshoot and improve performance, reliability, and maintainability in production systems
+- Collaborate closely with engineering and product teams to deliver high-quality solutions
+- Apply strong fundamentals in practice: data structures, algorithms, and software design principles
+- Take ownership of code quality by leading reviews, proposing refactors, and raising engineering standards
+- Act as a technical mentor for junior/mid engineers and contribute to building a strong engineering team
+- Apply AI skills to improve productivity and quality (e.g., using AI tools for prototyping, code assistance, test generation, debugging, documentation—while ensuring correctness and security)
+
+Bonus points:
+- Experience with Linux, Docker, Kubernetes, and CI/CD pipelines
+- Familiarity with microservices architecture and cloud-native concepts
+- Experience with observability/monitoring (metrics, logs, tracing)
+- Experience with message brokers/streaming (e.g., Kafka/RabbitMQ) and/or gRPC
+- Experience with testing practices (unit/integration) and engineering best practices
+- Familiarity with frontend development
+
+Job Requirements
+Age
+26 - 40 Years Old
+Gender
+Men / Women
+Military service
+Military service must be done
+Education
+Bachelor
+|
+Computer and IT
+Language
+English
+|
+Upper Intermediate 70%
+Software
+Go
+|
+Advanced
+PostgreSQL
+|
+Advanced
+Python
+|
+Advanced
+Docker
+|
+Intermediate
+Kubernetes
+|
+Basic
+Linux
+|
+Basic
+موقعیت های شغلی مشابه
+کارفرمای پاسخگو
+Senior Software Engineer (Golang)
+اسنپ باکس
+تهران، زعفرانیه
+
+14 روز پیش
+
+مشاهده
+
+Software Engineer (Golang) | Finance
+اسنپ
+تهران، مقدس اردبیلی- زعفرانیه
+
+18 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+توسعه‌دهنده ارشد بک‌اند (Senior Golang Developer)
+صراف
+تهران، عباس آباد (بهشتی)
+
+دیروز
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+Back-End Software Engineer
+ازکی‌سلر
+تهران، پارک وی
+
+4 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+Senior Backend Developer (FastAPI)
+کاریزما
+تهران، آرژانتین
+
+7 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+Senior Backend Developer (Golang, Gin)
+کاریزما
+تهران، آرژانتین
+
+7 روز پیش
+
+مشاهده
+
+Backend Developer (Go & Python)
+ایرانسل لبز
+تهران، پاسداران
+
+31 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+مهندس نرم‌افزار
+داتین
+پردیس
+
+14 روز پیش
+
+مشاهده
+
+کارفرمای پاسخگو
+Golang Developer
+پرداخت الکترونیک پاسارگاد
+تهران، سعادت آباد
+
+19 روز پیش
+
+مشاهده
+
+فوری
+برنامه‌نویس ارشد Golang
+کوییز آف کینگز
+تهران، فاطمی
+
+20 روز پیش
+
+مشاهده
+
+ارسال رزومه برای همکاران سیستم
+
+ارسال رزومه
+
+گزارش مشکل یا تخلف آگهی
+
+سوابق ارسال رزومه برای این شرکت
+کارجویان
+رزومه ساز دو زبانه
+جستجوی فرصت‌های شغلی
+استخدام‌های دولتی و سراسری
+تست‌های خود شناسی
+تست MBTI
+تست تیپ سنجی شغلی Holland
+تست NEO
+تست هوش های چندگانه
+تست هوش هیجانی Bar-On
+سوالات متداول
+رده بندی شرکت ها
+آشنایی با شرکت ها
+داده‌های بازار کار
+کارفرمایان
+ثبت آگهی جدید
+جستجوی بانک رزومه
+ارزیابی کارجویان
+پوشه‌‌ رزومه‌ها
+تعرفه‌ها
+نمایشگاه‌کار
+بخش کارفرمایان
+HR Vision
+ats کندو
+درباره جاب ویژن
+درباره ما
+سوالات متداول
+تماس با ما
+قوانین و مقررات
+سیاست‌نامه حریم خصوصی
+
+جاب‌ویژن بعنوان اولین ارائه دهنده بسته جامع خدمات کاریابی و استخدام، تجربه برگزاری موفق ادوار مختلف نمایشگاه‌های کار شریف و ایران را در کارنامه کاری خود دارد. سیستم هوشمند انطباق، رزومه ساز دو زبانه، تست‌های خودشناسی، ارتقای توانمندی‌ها به کمک پیشنهاد دوره‌های آموزشی و همکاری با معتبرترین سازمان‌ها برای استخدام از ویژگی‌های متمایز جاب‌ویژن است.
+
+جاب‌ویژن محصولی دانش بنیان شناخته شده است.
+
+دارای مجوز رسمی کاریابی الکترونیکی از وزارت کار، تعاون و رفاه اجتماعی

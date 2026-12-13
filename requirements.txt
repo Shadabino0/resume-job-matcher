@@ -1,4 +1,0 @@
-sentence-transformers
-numpy
-openai
-pydantic

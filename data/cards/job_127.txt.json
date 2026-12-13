@@ -1,0 +1,16 @@
+{
+ "title": "AI Engineer (Speech)",
+ "seniority": "Mid",
+ "years_required": "unknown",
+ "main_skills": [
+  "Deep Learning",
+  "PyTorch",
+  "TensorFlow",
+  "Signal Processing",
+  "Speech Recognition",
+  "Natural Language Processing",
+  "Python",
+  "Data Processing"
+ ],
+ "summary": "Responsible for designing, training, and optimizing speech recognition models, text-to-speech conversion, and other speech-based services."
+}

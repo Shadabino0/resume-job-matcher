@@ -1,0 +1,16 @@
+{
+ "title": "مهندس هوش مصنوعی",
+ "seniority": "mid",
+ "years_required": "3",
+ "main_skills": [
+  "Python",
+  "REST API",
+  "Docker",
+  "Kubernetes",
+  "Transformer",
+  "LLM",
+  "Prompt Engineering",
+  "Embedding Models"
+ ],
+ "summary": "یک مهندس هوش مصنوعی مسئول طراحی و توسعه محصولات مبتنی بر هوش مصنوعی و ارزیابی مدل‌های هوش مصنوعی"
+}

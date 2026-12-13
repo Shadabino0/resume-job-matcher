@@ -1,0 +1,267 @@
+https://jobvision.ir/jobs/1552538/%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-senior-data-engineer
+
+فرصت‌های شغلی
+محصولات
+رده‌بندی شرکت‌ها
+رزومه ساز
+ورود | ثبت نام
+بخش کارفرمایان / ثبت آگهی
+به کمک نیاز دارید؟
+Senior Data Engineer
+(Yesterday)
+Zibal
+Tehran/Amir Abad
+Full Time
+Working days and hours
+Saturday to Wednesday 9 - 18
+Business trips
+-
+Facilities and Benefits
+Loan -
+Military Service Option -
+Health insurance -
+Flexible working hours -
+Game room -
+Snacks -
+Resting space -
+Breakfast -
+Occasional packages and gifts
+
+این فرصت شغلی چقدر برای من مناسب است؟
+
+تناسب با موقعیت شغلیمقایسه با سایر متقاضیان
+درباره شرکت
+Company Size
+51 - 200 employees
+Industry
+IT / Software / Hardware
+Company Type
+Iranian company dealing only with Iranian entities
+Establishment year
+1396
+Ownership type
+Privately held
+توضیحات بیشتر 
+key Requirements
+3 years experience in similar position
+Python - Intermediate
+T-SQL - Intermediate
+Linux - Intermediate
+Apache Kafka - Intermediate
+Redis - Intermediate
+MongoDB - Intermediate
+Docker - Intermediate
+Job Description
+About The Role:
+
+
+We are looking for an experienced and passionate Senior Data Engineer to architect, build, and evolve our data engineering platform.
+You will work across data ingestion, processing, storage, analytics, data quality, and data governance, while collaborating closely with data team members, software engineers, and other cross-functional teams.
+The ideal candidate combines strong hands-on engineering skills with architectural thinking and is comfortable taking ownership of projects from design and implementation through deployment, monitoring, optimization, and continuous improvement.
+
+
+Responsibilities:
+Architect, design, and implement scalable data engineering platforms and pipelines.
+Design and implement robust batch and streaming data pipelines for high-volume and near-real-time data processing.
+Design and develop ETL/ELT pipelines to ingest data from databases, APIs, analytics platforms, event streams, and other data sources.
+Build and maintain analytical data platforms and data lakehouse solutions.
+Design efficient data models, schemas, transformations, and storage strategies for analytical workloads.
+Develop, test, document, and maintain scalable data transformation and modeling workflows.
+Work closely with data team members and cross-functional teams to design and implement scalable, reliable, and maintainable data pipelines.
+Build and maintain analytical dashboards and data visualizations to support business and operational decision-making.
+Establish practices for data quality, validation, observability, monitoring, lineage, and alerting.
+Deploy, monitor, maintain, and troubleshoot data services and pipelines in production environments.
+Troubleshoot and optimize production data pipelines, improving performance, reliability, and scalability.
+Collaborate with software engineers and business stakeholders to translate requirements into production-ready data solutions.
+Establish best practices for data engineering, security, testing, documentation, and version control.
+Research and evaluate new technologies and approaches to continuously improve the data platform.
+Provide technical guidance and mentorship to other engineers
+
+Requirements:
+3+ years of professional experience in data engineering or a related engineering role.
+Strong programming skills in Python.
+Good knowledge of SQL, ETL/ELT, data modeling, and data warehousing.
+Expertise in Apache Airflow, Apache Spark or dbt, and Apache Kafka.
+Hands-on experience building and maintaining data pipelines and data processing systems.
+Experience working with relational and NoSQL databases, such as PostgreSQL and MongoDB.
+Experience with containerization, Linux, and CI/CD.
+Understanding of batch and streaming data processing and distributed systems.
+Familiarity with data quality, observability, monitoring, and data governance.
+Experience with data lake or data lakehouse architectures is a plus.
+Strong problem-solving skills and ability to take end-to-end ownership of data engineering projects.
+Strong communication and collaboration skills.
+Job Requirements
+Gender
+Men / Women
+Software
+Python
+|
+Intermediate
+T-SQL
+|
+Intermediate
+Docker
+|
+Intermediate
+Linux
+|
+Intermediate
+Apache Kafka
+|
+Intermediate
+Redis
+|
+Intermediate
+MongoDB
+|
+Intermediate
+موقعیت های شغلی مشابه
+کارفرمای پاسخگو
+AI Engineer
+توسعه سامانه های نرم افزاری نگین - توسن
+تهران، گاندی
+
+13 روز پیش
+
+مشاهده
+
+فوری
+مهندس تحلیل داده‌های صنعتی و هوش مصنوعی
+نوین دانش آینده
+تهران، شیخ بهایی
+
+3 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+در حال بررسی رزومه ها
+Data & AI Engineer
+سمت و سوی آتیه
+تهران، میدان ولیعصر
+
+3 روز پیش
+
+مشاهده
+
+کارفرمای پاسخگو
+
+4
+
+کارشناس هوش مصنوعی
+فناپ
+تهران، جردن
+
+14 روز پیش
+
+مشاهده
+
+کارفرمای پاسخگو
+
+4
+
+AI Data & Analytics Engineer
+فناپ
+تهران، جردن
+
+17 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+Data Engineer
+گروه مدیریت سرمایه لیان
+تهران، آرژانتین
+
+3 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+در حال بررسی رزومه ها
+
+4.1
+
+مهندس هوش مصنوعی (AI Engineer) - آقا
+سحاب
+تهران، پاسداران
+
+4 روز پیش
+
+مشاهده
+
+Data Engineer
+دیجی پی
+تهران، ونک
+
+26 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+مهندس داده (Data Engineer)
+سامانه پردازان هوشمند کارا
+تهران، ونک
+
+6 روز پیش
+
+مشاهده
+
+فوری
+کارفرمای پاسخگو
+در حال بررسی رزومه ها
+مهندس هوش مصنوعی پردازش گفتار AI Engineer (Speech)
+داده پردازی رسپینا
+تهران، آرژانتین
+
+دیروز
+
+مشاهده
+
+ارسال رزومه برای راهکار نوین زیبال
+
+ارسال رزومه
+
+گزارش مشکل یا تخلف آگهی
+
+سوابق ارسال رزومه برای این شرکت
+کارجویان
+رزومه ساز دو زبانه
+جستجوی فرصت‌های شغلی
+استخدام‌های دولتی و سراسری
+تست‌های خود شناسی
+تست MBTI
+تست تیپ سنجی شغلی Holland
+تست NEO
+تست هوش های چندگانه
+تست هوش هیجانی Bar-On
+سوالات متداول
+رده بندی شرکت ها
+آشنایی با شرکت ها
+داده‌های بازار کار
+کارفرمایان
+ثبت آگهی جدید
+جستجوی بانک رزومه
+ارزیابی کارجویان
+پوشه‌‌ رزومه‌ها
+تعرفه‌ها
+نمایشگاه‌کار
+بخش کارفرمایان
+HR Vision
+ats کندو
+درباره جاب ویژن
+درباره ما
+سوالات متداول
+تماس با ما
+قوانین و مقررات
+سیاست‌نامه حریم خصوصی
+
+جاب‌ویژن بعنوان اولین ارائه دهنده بسته جامع خدمات کاریابی و استخدام، تجربه برگزاری موفق ادوار مختلف نمایشگاه‌های کار شریف و ایران را در کارنامه کاری خود دارد. سیستم هوشمند انطباق، رزومه ساز دو زبانه، تست‌های خودشناسی، ارتقای توانمندی‌ها به کمک پیشنهاد دوره‌های آموزشی و همکاری با معتبرترین سازمان‌ها برای استخدام از ویژگی‌های متمایز جاب‌ویژن است.
+
+جاب‌ویژن محصولی دانش بنیان شناخته شده است.
+
+دارای مجوز رسمی کاریابی الکترونیکی از وزارت کار، تعاون و رفاه اجتماعی

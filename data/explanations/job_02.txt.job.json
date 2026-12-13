@@ -1,0 +1,18 @@
+{
+ "required_skills": [
+  "Python",
+  "Git",
+  "statsmodels",
+  "scikit-learn",
+  "TensorFlow",
+  "PyTorch",
+  "Feature Engineering",
+  "SQL"
+ ],
+ "preferred_skills": [
+  "unknown"
+ ],
+ "min_years": "2 years",
+ "degree": "Bachelor or Master of Computer Science/Information Technology",
+ "summary": "Develop and improve time series prediction models using traditional methods and neural network approaches, and conduct continuous research and implementation of new prediction methods and tools."
+}

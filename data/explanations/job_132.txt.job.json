@@ -1,0 +1,26 @@
+{
+ "required_skills": [
+  "Python",
+  "Java",
+  "C++",
+  "TensorFlow",
+  "PyTorch",
+  "Keras",
+  "Scikit-learn",
+  "OpenCV",
+  "Git",
+  "Docker"
+ ],
+ "preferred_skills": [
+  "Prompt Engineering",
+  "Natural Language Processing (NLP)",
+  "Computer Vision",
+  "Data Science",
+  "Machine Learning",
+  "Deep Learning",
+  "Cybersecurity",
+  "Cybersecurity"
+ ],
+ "min_years": "2 years",
+ "degree": "Bachelor's or Master's"
+}

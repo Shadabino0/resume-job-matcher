@@ -1,9 +1,18 @@
-from evaluate_v2 import *
+import json
+from pathlib import Path
 
-resume, jobs, all_jobs, labels = load_data()
+from clean import strip_boilerplate
+from matcher import extract_skills, load_jobs
+
+resume = Path("data/resume.txt").read_text(encoding="utf-8")
+jobs = strip_boilerplate(load_jobs(), verbose=False)
+# بعد از این یکی، job_125.txt و job_139.txt رو امتحان کن
+name = "job_08.txt"
+
+expl = next(Path("data/explanations").glob(f"{name}.*.json"))
 print("مهارت‌های رزومه:", sorted(extract_skills(resume)))
-zeros = [n for n, v in score_skill_ratio(
-    resume, jobs, all_jobs).items() if v == 0]
-print("آگهی با امتیاز صفر:", len(zeros), "از", len(jobs))
-for n in ["job_11.txt", "job_13.txt", "job_14.txt"]:
-    print(n, labels[n], sorted(extract_skills(jobs[n])))
+print("\n--- توضیح Ollama ---")
+print(json.dumps(json.loads(expl.read_text(encoding="utf-8")),
+      ensure_ascii=False, indent=1))
+print("\n--- متن آگهی (تمیزشده) ---")
+print(jobs[name][:2500])

@@ -1,0 +1,29 @@
+{
+ "required_skills": [
+  "n8n",
+  "REST API",
+  "JavaScript",
+  "Git",
+  "Docker",
+  "PostgreSQL",
+  "API مدل‌های زبانی",
+  "Google Sheets",
+  "Google Forms",
+  "Google Calendar",
+  "API پنل‌های پیامکی",
+  "API مدل‌های زبانی (LLMs)",
+  "Prompt Engineering"
+ ],
+ "preferred_skills": [
+  "Agentic AI & AI Application Development",
+  "Transforming Speech to Text with Whisper",
+  "Deploying AI Models on Server",
+  "Meta Graph API",
+  "Canva",
+  "Designing AI Agents and Systems",
+  "Git",
+  "Version Control"
+ ],
+ "min_years": "2 years",
+ "degree": "unknown"
+}

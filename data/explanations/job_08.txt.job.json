@@ -1,0 +1,25 @@
+{
+ "required_skills": [
+  "Python",
+  "Git",
+  "OpenCV",
+  "Machine Learning",
+  "Deep Learning",
+  "Computer Vision",
+  "Image Processing",
+  "Object Detection",
+  "Image Classification",
+  "Image Segmentation"
+ ],
+ "preferred_skills": [
+  "3D Machine Vision",
+  "Vision-Language Models",
+  "Fine-tuning",
+  "Inference",
+  "Deployment",
+  "PyTorch",
+  "TensorFlow"
+ ],
+ "min_years": "2 years",
+ "degree": "Master or PhD"
+}

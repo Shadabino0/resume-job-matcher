@@ -1,0 +1,27 @@
+{
+ "required_skills": [
+  "n8n",
+  "REST API",
+  "JavaScript",
+  "Git",
+  "Google Sheets",
+  "Google Forms",
+  "Google Calendar",
+  "API models",
+  "Prompt Engineering",
+  "Project Management"
+ ],
+ "preferred_skills": [
+  "Docker",
+  "PostgreSQL",
+  "Whisper",
+  "Model deployment",
+  "Meta Graph API",
+  "Canva",
+  "AI Agent design",
+  "Version Control"
+ ],
+ "min_years": "3 years",
+ "degree": "unknown",
+ "summary": "The successful candidate will design, develop, and implement automation workflows using n8n, automate administrative, educational, sales, marketing, and human resources processes, integrate internal systems, design and implement AI agents, automate reporting and management dashboards, design intelligent customer service systems, automate content production and digital marketing processes, identify and optimize automation processes, maintain and monitor automation systems, adhere to data security and organizational data protection principles, and apply AI and automation skills to solve organizational challenges."
+}

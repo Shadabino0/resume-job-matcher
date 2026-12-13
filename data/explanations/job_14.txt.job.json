@@ -1,0 +1,28 @@
+{
+ "required_skills": [
+  "AI",
+  "MachineLearning",
+  "DataScience",
+  "SoftwareDevelopment",
+  "SEO",
+  "ContentCreation",
+  "ImageGeneration",
+  "VideoProduction",
+  "ProjectManagement",
+  "Leadership"
+ ],
+ "preferred_skills": [
+  "Python",
+  "JavaScript",
+  "Docker",
+  "Git",
+  "AWS",
+  "GoogleCloud",
+  "DataAnalysis",
+  "UXDesign",
+  "MachineLearningModels"
+ ],
+ "min_years": "1 year",
+ "degree": "unknown",
+ "summary": "The ideal candidate will develop and improve AI-driven software and processes for Dnro, a company specializing in electric bicycles, scooters, and other electric products, focusing on AI applications for software development, process optimization, and content creation."
+}

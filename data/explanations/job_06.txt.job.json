@@ -1,0 +1,22 @@
+{
+ "required_skills": [
+  "Python",
+  "FastAPI",
+  "Microsoft SQL Server",
+  "Docker"
+ ],
+ "preferred_skills": [
+  "LLM",
+  "ASR",
+  "TTS",
+  "Prompt Engineering",
+  "Agent Development",
+  "Function Calling",
+  "Fine-tuning",
+  "Streaming ASR",
+  "Voice Cloning",
+  "Real-time Inference"
+ ],
+ "min_years": "3 years",
+ "degree": "Bachelor or Master"
+}

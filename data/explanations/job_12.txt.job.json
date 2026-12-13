@@ -1,0 +1,23 @@
+{
+ "required_skills": [
+  "Python",
+  "Docker",
+  "Linux",
+  "Git",
+  "Microsoft SQL Server"
+ ],
+ "preferred_skills": [
+  "Kubernetes",
+  "MLflow",
+  "Airflow",
+  "Feature Store",
+  "Prometheus",
+  "Grafana",
+  "RAG",
+  "Serving",
+  "Observability"
+ ],
+ "min_years": "unknown",
+ "degree": "unknown",
+ "summary": "The AI-enabled MLOps Engineer will be responsible for deploying machine learning models into production environments, managing operational and maintenance tasks, and ensuring the security and quality of the systems."
+}

@@ -14,6 +14,7 @@ from pathlib import Path
 
 from rank_bm25 import BM25Okapi
 
+from clean import strip_boilerplate
 from evaluate import load_labels, ndcg_at_k, precision_at_k
 from matcher import extract_skills, load_jobs, rank_jobs
 
@@ -27,8 +28,8 @@ OLD_18 = {f"job_{i:02d}.txt" for i in range(1, 19)}
 def load_data():
     labels = load_labels()
     resume = Path("data/resume.txt").read_text(encoding="utf-8")
-    # همه‌ی آگهی‌ها، برای آمار کلمات BM25
-    all_jobs = load_jobs()
+    # همه‌ی آگهی‌ها (بدون قالب سایت)، برای آمار کلمات BM25
+    all_jobs = strip_boilerplate(load_jobs())
     jobs = {n: t for n, t in all_jobs.items() if n in labels}
     return resume, jobs, all_jobs, {n: labels[n] for n in jobs}
 

@@ -1,0 +1,23 @@
+{
+ "required_skills": [
+  "SQL",
+  "Machine Learning Algorithms",
+  "Data Structures",
+  "Data Analysis",
+  "Database Management",
+  "Scoring Systems",
+  "Ranking Systems",
+  "Pattern Recognition",
+  "Algorithm Design",
+  "Problem Solving"
+ ],
+ "preferred_skills": [
+  "Deep Learning",
+  "Data Mining",
+  "Data Visualization",
+  "Predictive Analytics"
+ ],
+ "min_years": "3 years",
+ "degree": "Bachelor or Master",
+ "summary": "A Machine Learning Engineer with a strong background in algorithms, data structures, and database management, responsible for designing and developing machine learning algorithms, defining matching criteria, designing scoring systems and ranking systems, analyzing data, and continuously improving the quality and efficiency of data-driven processes."
+}

@@ -1,0 +1,20 @@
+{
+ "required_skills": [
+  "Image Processing",
+  "Computer Vision",
+  "Machine Learning",
+  "Model Development",
+  "Problem Solving",
+  "Team Collaboration",
+  "High-Tech Projects"
+ ],
+ "preferred_skills": [
+  "Deep Learning",
+  "Software Development",
+  "Hardware Design",
+  "Data Science"
+ ],
+ "min_years": "5 years",
+ "degree": "Master or PhD",
+ "summary": "The job requires a skilled AI Engineer with expertise in image processing, computer vision, and machine learning to develop and deploy advanced artificial intelligence solutions for high-tech projects."
+}

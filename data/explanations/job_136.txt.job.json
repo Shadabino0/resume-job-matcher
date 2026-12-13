@@ -1,0 +1,24 @@
+{
+ "required_skills": [
+  "Python",
+  "REST API",
+  "Linux",
+  "Docker",
+  "English",
+  "Machine Learning",
+  "Deep Learning",
+  "Research and Development",
+  "Software Development"
+ ],
+ "preferred_skills": [
+  "Big Language Models",
+  "Vector Databases",
+  "AI Agents",
+  "Data Analysis",
+  "Data Reporting",
+  "Process Monitoring",
+  "Decision Support"
+ ],
+ "min_years": "3 years",
+ "degree": "unknown"
+}

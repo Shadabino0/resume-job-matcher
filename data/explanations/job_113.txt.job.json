@@ -1,0 +1,20 @@
+{
+ "required_skills": [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "React",
+  "Next.js",
+  "Vue.js",
+  "TypeScript",
+  "Angular"
+ ],
+ "preferred_skills": [
+  "TypeScript",
+  "Next.js",
+  "Vue.js",
+  "Angular"
+ ],
+ "min_years": "3 years",
+ "degree": "unknown"
+}

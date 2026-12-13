@@ -1,0 +1,34 @@
+{
+ "required_skills": [
+  "Python",
+  "Object Oriented",
+  "Design Patterns",
+  "Clean Code",
+  "Code Quality",
+  "Transformers",
+  "PyTorch",
+  "TensorFlow",
+  "OpenCV",
+  "LangChain",
+  "Prompt Engineering",
+  "Instruction Tuning",
+  "Machine Learning",
+  "Deep Learning",
+  "NLP",
+  "API Development",
+  "UI Development",
+  "NoSQL Databases",
+  "RDBS",
+  "Vector Databases",
+  "RAG",
+  "Chain/Agent",
+  "Docker",
+  "MLOps",
+  "Git"
+ ],
+ "preferred_skills": [
+  "unknown"
+ ],
+ "min_years": "3 years",
+ "degree": "Bachelor or Master"
+}

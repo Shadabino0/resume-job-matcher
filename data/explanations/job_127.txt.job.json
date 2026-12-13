@@ -1,0 +1,31 @@
+{
+ "required_skills": [
+  "Python",
+  "PyTorch",
+  "TensorFlow",
+  "Wav2Vec2",
+  "HuBERT",
+  "Whisper",
+  "FastSpeech",
+  "Librosa",
+  "PyAudio",
+  "Hugging Face",
+  "Datasets/Transformers",
+  "MLOps",
+  "Quantization",
+  "ONNX",
+  "TensorRT"
+ ],
+ "preferred_skills": [
+  "Librosa",
+  "PyAudio",
+  "Hugging Face",
+  "Datasets/Transformers",
+  "MLOps",
+  "Quantization",
+  "ONNX",
+  "TensorRT"
+ ],
+ "min_years": "5 years",
+ "degree": "Bachelor or Master"
+}

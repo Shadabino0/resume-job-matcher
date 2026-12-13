@@ -1,0 +1,35 @@
+{
+ "required_skills": [
+  "Python",
+  "REST API",
+  "Docker",
+  "Kubernetes",
+  "Transformer",
+  "LLM",
+  "Prompt Engineering",
+  "Embedding Models",
+  "Vector Database",
+  "LLM Evaluation",
+  "Fine-tuning",
+  "LoRA",
+  "Quantization",
+  "vLLM",
+  "Latency",
+  "Throughput",
+  "Token Usage",
+  "Model Deployment",
+  "MLOps",
+  "LLMOps",
+  "Security",
+  "Prompt Injection",
+  "Guardrails"
+ ],
+ "preferred_skills": [
+  "Multimodal AI",
+  "Tool Calling",
+  "MCP",
+  "Context Engineering"
+ ],
+ "min_years": "3 years",
+ "degree": "Bachelor or Master"
+}

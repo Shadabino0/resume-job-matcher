@@ -1,0 +1,22 @@
+{
+ "required_skills": [
+  "Python",
+  "STT",
+  "TTS",
+  "Fine-tuning",
+  "PyTorch",
+  "TensorFlow",
+  "Hugging Face Transformers",
+  "LangChain",
+  "Transformer",
+  "Attention"
+ ],
+ "preferred_skills": [
+  "LLM",
+  "RAG",
+  "Linux",
+  "Real-world projects"
+ ],
+ "min_years": "unknown",
+ "degree": "unknown"
+}

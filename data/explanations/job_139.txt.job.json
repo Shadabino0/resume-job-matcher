@@ -1,0 +1,27 @@
+{
+ "required_skills": [
+  "Python",
+  "T-SQL",
+  "REST API",
+  "Docker",
+  "Apache Kafka",
+  "Postman",
+  "Machine Learning",
+  "Data Processing",
+  "API Development",
+  "CI/CD"
+ ],
+ "preferred_skills": [
+  "PyTorch",
+  "scikit-learn",
+  "XGBoost",
+  "RAG",
+  "Vector Database",
+  "LLM",
+  "Apache Airflow",
+  "Kafka",
+  "Airflow"
+ ],
+ "min_years": "2 years",
+ "degree": "Bachelor or Master"
+}

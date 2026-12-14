@@ -1,0 +1,122 @@
+[
+    {
+        "q": "کدام آگهی‌ها Kafka می‌خواهند؟",
+        "keyword": "Kafka"
+    },
+    {
+        "q": "کدام آگهی‌ها به Airflow نیاز دارند؟",
+        "keyword": "Airflow"
+    },
+    {
+        "q": "کدام آگهی‌ها OpenCV می‌خواهند؟",
+        "keyword": "OpenCV"
+    },
+    {
+        "q": "کدام آگهی‌ها با n8n کار می‌کنند؟",
+        "keyword": "n8n"
+    },
+    {
+        "q": "کدام آگهی‌ها LangChain می‌خواهند؟",
+        "keyword": "LangChain"
+    },
+    {
+        "q": "کدام آگهی‌ها به Whisper اشاره کرده‌اند؟",
+        "keyword": "Whisper"
+    },
+    {
+        "q": "کدام آگهی‌ها Kubernetes می‌خواهند؟",
+        "keyword": "Kubernetes"
+    },
+    {
+        "q": "کدام آگهی‌ها XGBoost می‌خواهند؟",
+        "keyword": "XGBoost"
+    },
+    {
+        "q": "کدام آگهی‌ها Power BI می‌خواهند؟",
+        "keyword": "Power BI"
+    },
+    {
+        "q": "کدام آگهی‌ها با Hugging Face کار می‌کنند؟",
+        "keyword": "Hugging Face"
+    },
+    {
+        "q": "کدام آگهی‌ها پایان خدمت می‌خواهند؟",
+        "keyword": "پایان خدمت"
+    },
+    {
+        "q": "کدام آگهی‌ها ۶ سال سابقه می‌خواهند؟",
+        "keyword": "6 سال سابقه"
+    },
+    {
+        "q": "وظایف کارشناس ارشد پردازش تصویر چیست؟",
+        "expected_jobs": [
+            "job_08.txt"
+        ]
+    },
+    {
+        "q": "کدام آگهی دنبال کسی برای پیش‌بینی سری زمانی است؟",
+        "expected_jobs": [
+            "job_02.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی درباره‌ی طراحی سیستم امتیازدهی و رتبه‌بندی و Matching است؟",
+        "expected_jobs": [
+            "job_13.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی برای شرکتی است که دوچرخه و اسکوتر برقی تولید می‌کند؟",
+        "expected_jobs": [
+            "job_14.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی کارآموز پشتیبانی فنی DevOps می‌خواهد؟",
+        "expected_jobs": [
+            "job_110.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی برای ساخت اتوماسیون فرایندهای سازمانی با ابزارهای کم‌کد است؟",
+        "expected_jobs": [
+            "job_138.txt",
+            "job_01.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی تحلیلگر داده‌های صنعتی با Excel و Access می‌خواهد؟",
+        "expected_jobs": [
+            "job_135.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی مهندس هوش مصنوعی پردازش گفتار می‌خواهد؟",
+        "expected_jobs": [
+            "job_127.txt"
+        ],
+        "verify": true
+    },
+    {
+        "q": "کدام آگهی‌ها Rust می‌خواهند؟",
+        "keyword": "Rust"
+    },
+    {
+        "q": "کدام آگهی‌ها Haskell می‌خواهند؟",
+        "keyword": "Haskell"
+    },
+    {
+        "q": "کدام آگهی‌ها COBOL می‌خواهند؟",
+        "keyword": "COBOL"
+    },
+    {
+        "q": "کدام آگهی‌ها Salesforce می‌خواهند؟",
+        "keyword": "Salesforce"
+    }
+]

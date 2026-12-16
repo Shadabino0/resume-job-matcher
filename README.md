@@ -147,4 +147,4 @@ data/labels.csv      hand labels (file name, 0/1/2)
 
 ## Data note
 
-Job postings were collected from a public job board for personal use. The scraped text is not included in this repository; respect the site's terms of use if you collect data yourself.
+Job postings were collected from a public job board for personal use. 

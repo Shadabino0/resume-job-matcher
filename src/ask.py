@@ -33,8 +33,10 @@ Return ONLY a JSON object of this form:
              "quote": "words copied EXACTLY, character for character, from that excerpt (max 15 words); do not translate or fix them"}]}
 Rules:
 - Every claim must be directly supported by one excerpt. Never use outside knowledge and never guess.
+- If the question asks WHICH postings (a list), give ONE claim for EACH different posting in the excerpts that matches,
+  naming its job title in the claim text. Do not stop after the first match.
 - If the excerpts do not contain the answer, return {"found": false, "claims": []}.
-- At most 6 claims. Mention the job title in the claim text when the answer concerns different postings."""
+- At most 6 claims."""
 
 
 # ───────────── بررسی ارجاع‌ها (بدون LLM) ─────────────
